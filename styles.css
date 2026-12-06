@@ -1,0 +1,10 @@
+input.solved {
+  color: #0066cc;
+  font-weight: normal;
+}
+
+input.invalid {
+  background-color: #ffe5e5;
+  color: #cc0000;
+  font-weight: bold;
+}

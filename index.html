@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <h1>Sudoku</h1>
+    <p id="message"></p>
+    <form id="sudoku-form">
+        <table>
+            <tr>
+                <td><input type="number" id="A1" name="A1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A2" name="A2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A3" name="A3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="B1" name="B1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B2" name="B2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B3" name="B3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="C1" name="C1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C2" name="C2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C3" name="C3" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="A4" name="A4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A5" name="A5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A6" name="A6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="B4" name="B4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B5" name="B5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B6" name="B6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="C4" name="C4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C5" name="C5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C6" name="C6" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="A7" name="A7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A8" name="A8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="A9" name="A9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="B7" name="B7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B8" name="B8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="B9" name="B9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="C7" name="C7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C8" name="C8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="C9" name="C9" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr><td>-----</td><td>-----</td><td>-----</td><td></td><td>-----</td><td>-----</td><td>-----</td><td></td><td>-----</td><td>-----</td><td>-----</td></tr>
+            <tr>
+                <td><input type="number" id="D1" name="D1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D2" name="D2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D3" name="D3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="E1" name="E1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E2" name="E2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E3" name="E3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="F1" name="F1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F2" name="F2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F3" name="F3" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="D4" name="D4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D5" name="D5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D6" name="D6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="E4" name="E4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E5" name="E5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E6" name="E6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="F4" name="F4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F5" name="F5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F6" name="F6" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="D7" name="D7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D8" name="D8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="D9" name="D9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="E7" name="E7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E8" name="E8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="E9" name="E9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="F7" name="F7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F8" name="F8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="F9" name="F9" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr><td>-----</td><td>-----</td><td>-----</td><td></td><td>-----</td><td>-----</td><td>-----</td><td></td><td>-----</td><td>-----</td><td>-----</td></tr>
+            <tr>
+                <td><input type="number" id="G1" name="G1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G2" name="G2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G3" name="G3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="H1" name="H1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H2" name="H2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H3" name="H3" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="I1" name="I1" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I2" name="I2" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I3" name="I3" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="G4" name="G4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G5" name="G5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G6" name="G6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="H4" name="H4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H5" name="H5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H6" name="H6" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="I4" name="I4" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I5" name="I5" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I6" name="I6" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td><input type="number" id="G7" name="G7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G8" name="G8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="G9" name="G9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="H7" name="H7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H8" name="H8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="H9" name="H9" min="1" max="9" autocomplete="off"></td>
+                <td>|</td>
+                <td><input type="number" id="I7" name="I7" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I8" name="I8" min="1" max="9" autocomplete="off"></td>
+                <td><input type="number" id="I9" name="I9" min="1" max="9" autocomplete="off"></td>
+            </tr>
+            <tr>
+                <td colspan="11">
+                    <button id="sudoku-button" type="submit">Vyřešit sudoku</button>
+                    <button id="clear-button" type="button">Vymazat</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
